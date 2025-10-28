@@ -1,0 +1,199 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: #fff;
+  text-align: center;
+}
+/* Botón Volver */
+.btn-volver {
+  position: fixed;       /* Fijo en pantalla (no se mueve con el scroll) */
+  top: 20px;             /* Distancia desde la parte superior */
+  right: 20px;           /* Distancia desde el borde derecho */
+  background: #ffd700;   /* Dorado */
+  color: #000;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-family: 'Montserrat', sans-serif;
+  cursor: pointer;
+  transition: 0.3s;
+  z-index: 1000;         /* Asegura que esté encima de todo */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.btn-volver:hover {
+  background: white;
+  color: #000;
+}
+
+header {
+  padding: 20px;
+  background: rgba(0,0,0,0.7);
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.5);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  color: #00e5ff;
+}
+
+.container {
+  margin: 40px auto;
+  max-width: 1000px;
+  padding: 20px;
+}
+
+.video-box {
+  background: #000;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.6);
+}
+
+.note {
+  margin-top: 15px;
+  font-size: 1.1rem;
+  color: #ddd;
+}
+
+.note a {
+  color: #00e5ff;
+  font-weight: bold;
+}
+
+.previous-matches {
+  margin-top: 40px;
+}
+
+.previous-matches h2 {
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+  color: #ffcc00;
+}
+
+.thumbnails {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.thumbnails img {
+  width: 200px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.thumbnails img:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.8);
+}
+
+.admin-box {
+  margin-top: 40px;
+}
+
+.admin-box button {
+  background: #00e5ff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.admin-box button:hover {
+  background: #00b3cc;
+}
+
+.admin-box input {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  margin: 5px;
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  margin-top: 50px;
+  padding: 15px;
+  font-size: 0.9rem;
+  background: rgba(0,0,0,0.7);
+}
+.thumbnails {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.thumbnails iframe {
+  width: 300px;
+  height: 170px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.thumbnails iframe:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.8);
+}
+
+@media (max-width: 600px) {
+  .thumbnails iframe {
+    width: 90%;
+    height: 200px;
+  }
+}
+
+
+/* ================== RESPONSIVE DESIGN ================== */
+
+/* --- Para tablets (ancho máximo 992px) --- */
+@media (max-width: 992px) {
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .menu ul {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .menu ul li a {
+    font-size: 16px;
+  }
+
+  .logo img {
+    height: 60px;
+    margin-bottom: 10px;
+  }
+
+  .btn-volver {
+    padding: 8px 14px;
+    font-size: 0.9rem;
+  }
+
+  .titulo-principal h1 {
+    font-size: 40px;
+  }
+
+  .lista-equipos {
+    gap: 15px;
+  }
+
+  .equipo-card {
+    width: 180px;
+  }
+}

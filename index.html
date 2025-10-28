@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>intercursos JJ</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Carrusel de fondo -->
+  <div class="background-carousel">
+    <div class="carousel">
+      <img src="imagen1.jpeg" class="carousel-img active" alt="Imagen 1">
+      <img src="imagen2.jpeg" class="carousel-img" alt="Imagen 2">
+      <img src="imagen3.jpeg" class="carousel-img" alt="Imagen 3">
+    </div>
+  </div>
+
+  <!-- Botón de menú -->
+  <button class="toggle-btn" onclick="toggleSidebar()">☰</button>
+
+  <!-- Sidebar -->
+  <div class="sidebar" id="sidebar">
+    <div class="logo">
+      <h2>intercursos</h2>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="../proyecto-chat/informacion.html" target="_blank">Información</a></li>
+        <li><a href="streaming.html">Streaming</a></li>
+        <li><a href="mision-vision.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Contenido principal -->
+  <div class="main-content">
+
+    <!-- Encabezado con escudo -->
+    <div class="top-header">
+      <h1>José Joaquín Casas Intercursos</h1>
+      <img src="escudo.png" alt="Escudo Colegio" class="escudo">
+    </div>
+
+    <!-- Sección de tarjetas -->
+    <section class="destacado">
+      <div class="destacado-header">
+        <h2>Categorías</h2>
+      </div>
+
+      <div class="cards-grandes">
+        <a href="../micro Juvenil/micro.html" class="card-link">
+          <div class="card">
+            <div class="card-icon" style="background-image: url('https://images.app.goo.gl/nA16sfTXDr1zLR1y8');"></div>
+            <h3>Microfútbol Juvenil</h3>
+            <p>Microfútbol juvenil (cursos 9, 10 y 11 )</p>
+          </div>
+        </a>
+
+        <a href="basketball.html" class="card-link">
+          <div class="card">
+            <div class="card-icon" style="background-image: url('icono-basketball.png');"></div>
+            <h3>Microfútbol Prejuvenil </h3>
+            <p>Intercursos prejuveniles (cursos 6 , 7 y 8 )</p>
+          </div>
+        </a>
+
+        <a href="microfemenino.html" class="card-link">
+          <div class="card">
+            <div class="card-icon" style="background-image: url('https://images.app.goo.gl/nA16sfTXDr1zLR1y8');"></div>
+            <h3>Microfútbol Femenino</h3>
+            <p>Microfútbol conformado por mujeres.</p>
+          </div>
+        </a>
+      </div>
+
+      <!-- Tarjeta decorativa -->
+      <div class="card decorativa">
+        <h3>Próximamente Categoría Juvenil</h3>
+        <p>No disponible por ahora</p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; en la jugada
+    </footer>
+  </div>
+
+  <!-- Script JS externo -->
+  <script>
+    function toggleSidebar() {
+      document.getElementById("sidebar").classList.toggle("active");
+    }
+
+    let currentSlide = 0;
+    const images = document.querySelectorAll('.carousel-img');
+
+    function showSlide(index) {
+      images.forEach((img, i) => {
+        img.classList.remove('active');
+        if (i === index) {
+          img.classList.add('active');
+        }
+      });
+    }
+
+    setInterval(() => {
+      currentSlide = (currentSlide + 1) % images.length;
+      showSlide(currentSlide);
+    }, 4000);
+  </script>
+</body>
+</html>

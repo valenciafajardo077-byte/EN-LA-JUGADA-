@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Streaming en Vivo - Intercursos JJC</title>
+  <link rel="stylesheet" href="streaming.css">
+</head>
+<body>
+
+  <!-- 🔙 Botón Volver -->
+  <a href="../inicio/index.html" class="btn-volver">Volver</a>
+
+  <!-- 🔐 Botón de modo admin global -->
+  <button id="btn-admin" class="btn-admin">🔒</button>
+
+  <!-- 🏆 Encabezado -->
+  <header>
+    <h1>Transmisión en Vivo</h1>
+    <p>La emoción de Intercursos desde tu dispositivo móvil</p>
+  </header>
+
+  <main class="container">
+    
+    <!-- 🎥 Video principal en vivo -->
+    <section class="video-principal">
+      <div class="video-box">
+        <iframe 
+          id="liveVideo"
+          width="100%" 
+          height="500" 
+          src=""
+          title="Streaming en vivo"
+          frameborder="0" 
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <p class="note">
+        Si tienes problemas con el directo, visita nuestro canal de YouTube: 
+        <a href="https://www.youtube.com/channel/UC57JbOPEv1QyzBZXCofbODQ" target="_blank">Intercursos JJC</a>
+      </p>
+    </section>
+
+    <!-- 🎬 Partidos anteriores -->
+    <section class="previous-matches">
+      <h2>Ver Partidos Anteriores</h2>
+
+      <div class="thumbnails">
+        <div class="video-item" data-video="https://www.youtube.com/embed/4d4MYPEfBVU?si=J-u35WwluWnUYMHN">
+          <iframe
+            src="https://www.youtube.com/embed/4d4MYPEfBVU?si=J-u35WwluWnUYMHN"
+            title="Partido 1"
+            frameborder="0"
+            allowfullscreen>
+          </iframe>
+          <p class="video-title">Primera parte Final - Fútbol Masculino</p>
+        </div>
+
+        <div class="video-item" data-video="https://www.youtube.com/embed/YuVfFsnOyJA?si=6BRmDDYQ6WBnyVdX">
+          <iframe
+            src="https://www.youtube.com/embed/YuVfFsnOyJA?si=6BRmDDYQ6WBnyVdX"
+            title="Partido 2"
+            frameborder="0"
+            allowfullscreen>
+          </iframe>
+          <p class="video-title">Segunda parte Final -Fútbol Masculino</p>
+        </div>
+
+        <div class="video-item" data-video="https://www.youtube.com/embed/e3Vpvqkky_k?si=AKnLxihXztuA1IzZ">
+          <iframe
+            src="https://www.youtube.com/embed/e3Vpvqkky_k?si=AKnLxihXztuA1IzZ"
+            title="Partido 3"
+            frameborder="0"
+            allowfullscreen>
+          </iframe>
+          <p class="video-title">Partido 3 - Fútbol Masculino</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🔒 Panel del administrador (se mostrará solo si está en modo admin) -->
+    <section class="admin-only" style="display:none;">
+      <h3>Panel de administrador</h3>
+      <input type="text" id="newVideo" placeholder="Pegue link embed de YouTube">
+      <button id="btn-change-video">Cambiar Directo</button>
+    </section>
+  </main>
+
+  <!-- ⚽ Pie de página -->
+  <footer>
+    <p>Intercursos JJC - Plataforma de Streaming</p>
+  </footer>
+
+  <!-- 🧠 Scripts -->
+  <script type="module" src="../micro Juvenil/admin.js"></script>
+  <script type="module" src="streaming.js"></script>
+
+</body>
+</html>
